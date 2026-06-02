@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KarimStore — Checkout</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <main class="checkout">
+        <header class="checkout__header">
+            <h1>KarimStore</h1>
+            <p>Mobile Services — Checkout</p>
+        </header>
+
+        <section class="summary">
+            <h2>Order Summary</h2>
+            <ul class="summary__items">
+                <li><span>Mobile Service Plan</span><span>EGP 250.00</span></li>
+                <li><span>Delivery</span><span>EGP 30.00</span></li>
+            </ul>
+            <div class="summary__total">
+                <span>Total</span><span>EGP 280.00</span>
+            </div>
+        </section>
+
+        <form class="payment" id="checkout-form">
+            <h2>Payment Method</h2>
+
+            <label class="payment__option">
+                <input type="radio" name="payment-method" value="cash-on-delivery" checked>
+                <span class="payment__label">
+                    <span class="payment__name">Cash on Delivery</span>
+                    <span class="payment__desc">Pay with cash when your order arrives.</span>
+                </span>
+            </label>
+
+            <label class="payment__option">
+                <input type="radio" name="payment-method" value="instapay">
+                <span class="payment__label">
+                    <span class="payment__name">InstaPay</span>
+                    <span class="payment__desc">Pay instantly from your bank account via InstaPay.</span>
+                </span>
+            </label>
+
+            <label class="payment__option">
+                <input type="radio" name="payment-method" value="visa">
+                <span class="payment__label">
+                    <span class="payment__name">Visa</span>
+                    <span class="payment__desc">Pay securely with your Visa card.</span>
+                </span>
+            </label>
+
+            <button type="submit" class="payment__submit">Place Order</button>
+        </form>
+    </main>
+</body>
+</html>

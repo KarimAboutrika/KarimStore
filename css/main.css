@@ -1,3 +1,125 @@
-body{
+body {
     font-size: 20px;
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f4f5f7;
+    color: #1a1a1a;
+}
+
+.checkout {
+    max-width: 520px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+.checkout__header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.checkout__header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.checkout__header p {
+    margin: 4px 0 0;
+    color: #6b7280;
+    font-size: 16px;
+}
+
+.summary,
+.payment {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px 24px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+}
+
+.summary h2,
+.payment h2 {
+    margin-top: 0;
+    font-size: 22px;
+}
+
+.summary__items {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 12px;
+}
+
+.summary__items li,
+.summary__total {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    font-size: 17px;
+}
+
+.summary__total {
+    border-top: 1px solid #e5e7eb;
+    font-weight: 700;
+    font-size: 19px;
+}
+
+.payment__option {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+}
+
+.payment__option:hover {
+    border-color: #c7cbd1;
+}
+
+.payment__option input {
+    margin-top: 4px;
+    width: 18px;
+    height: 18px;
+    accent-color: #2563eb;
+}
+
+.payment__label {
+    display: flex;
+    flex-direction: column;
+}
+
+.payment__name {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.payment__desc {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.payment__option:has(input:checked) {
+    border-color: #2563eb;
+    background: #eff4ff;
+}
+
+.payment__submit {
+    width: 100%;
+    margin-top: 8px;
+    padding: 14px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    background: #2563eb;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.payment__submit:hover {
+    background: #1d4ed8;
 }
